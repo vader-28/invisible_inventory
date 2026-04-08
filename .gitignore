@@ -1,0 +1,24 @@
+# Dependencies & build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Env & secrets (never commit)
+.env
+.env.*
+!.env.example
+.dev.vars
+apps/**/.env.local
+apps/worker/.dev.vars
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE / tooling
+.idea/
+.qodo/
+
+# Cloudflare Wrangler local cache (do not commit)
+**/.wrangler/

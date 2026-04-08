@@ -1,0 +1,11 @@
+name = "invisible-inventory-worker"
+main = "src/index.ts"
+compatibility_date = "2026-04-01"
+
+# Secrets (production): wrangler secret put GEMINI_API_KEY
+# wrangler secret put SUPABASE_URL
+# wrangler secret put SUPABASE_SERVICE_ROLE_KEY
+#
+# Local dev: wrangler dev --var SUPABASE_URL=https://... --var SUPABASE_SERVICE_ROLE_KEY=...
+# or use `.dev.vars` (gitignored) with KEY=value lines
+

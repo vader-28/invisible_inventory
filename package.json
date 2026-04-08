@@ -1,0 +1,20 @@
+{
+  "name": "invisible-inventory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Invisible Inventory monorepo (PWA + Worker)",
+  "scripts": {
+    "dev": "npm run dev -w @inv/pwa & npm run dev -w @inv/worker",
+    "dev:pwa": "npm run dev -w @inv/pwa",
+    "dev:worker": "npm run dev -w @inv/worker",
+    "build": "npm run build -w @inv/pwa && npm run build -w @inv/worker",
+    "lint": "echo \"(optional) add Biome later\""
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
